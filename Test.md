@@ -18,7 +18,7 @@ Afterward, the (VS Code) terminal prompts a line like this "Ready! Your webhook 
 
 **Maintain the secret within your [config.php](#set-stripe-webhook-secret)!**
 
-## Copy & Paste Test-Snippet fordebug
+## Copy & Paste Debug Snippet
 
 Place this snippet somewhere in your template, e.g. intro.php.
 
