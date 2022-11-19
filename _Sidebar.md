@@ -5,4 +5,3 @@
 * [Test](https://github.com/kreativ-anders/kirby-memberkit#test)
 * [Examples](https://github.com/kreativ-anders/kirby-memberkit#examples)
 * [Notes](https://github.com/kreativ-anders/kirby-memberkit#notes)
-* [Support](https://github.com/kreativ-anders/kirby-memberkit#support)
