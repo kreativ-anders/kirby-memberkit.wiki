@@ -5,5 +5,4 @@
 * [Test](https://github.com/kreativ-anders/kirby-memberkit#test)
 * [Examples](https://github.com/kreativ-anders/kirby-memberkit#examples)
 * [Notes](https://github.com/kreativ-anders/kirby-memberkit#notes)
-  * [Kirby CMS Licence](https://github.com/kreativ-anders/kirby-memberkit#kirby-cms-license)
 * [Support](https://github.com/kreativ-anders/kirby-memberkit#support)
