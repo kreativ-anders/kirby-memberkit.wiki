@@ -1,4 +1,4 @@
-* [Functional Overview?](https://github.com/kreativ-anders/kirby-memberkit/wiki/Function-Overview)
+* [Function Overview](https://github.com/kreativ-anders/kirby-memberkit/wiki/Function-Overview)
   * [Logic Index](https://github.com/kreativ-anders/kirby-memberkit/wiki/Logic-Index)
 * [Installation](https://github.com/kreativ-anders/kirby-memberkit#installation)
 * [Get Started](https://github.com/kreativ-anders/kirby-memberkit#get-started)
