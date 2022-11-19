@@ -13,7 +13,7 @@ var_dump($kirby->users()->migrateStripeCustomers()); // TO SEE THE NUMBER OF MIG
 Stripe users are created automatically via hook after a successful user creation/registration. Check out the [Kirby Add-on Userkit](https://github.com/kreativ-anders/kirby-userkit) to allow self-registration and updates to kirby users.
 The logic applies to users' email changes and user deletion as well.
 
-### Add a stripe checkout button
+# Add a stripe checkout button
 
 1. Create a URL for a dedicated tier:
 
@@ -41,11 +41,11 @@ The snippet also includes the required JavaScript to initialize the checkout and
 
 > Just be careful not to add the same id twice!
 
-### Successful subscription checkout
+# Successful subscription checkout
 
 In case the stripe checkout was successful, stripe redirects to a hidden URL (captured via another route internally) that handles the user update procedure, e.g., payment status or set the subscribed tier name. Afterward, the redirect to **YOUR** individual succuss page ([set in config.php](#set-cancelsuccess-urls)) is triggered. In case the user return via cancel command on stripe checkout, the user will be immediately redirected to **YOUR** individual cancel page (set in config.php as well).
 
-### Manage stripe subscription
+# Manage stripe subscription
 
 Changes regarding payment interval, subscription upgrades/downgrades, or even cancelation is **all covered** within the [Stripe Customer Portal](https://stripe.com/blog/billing-customer-portal). The only thing you have to do is showing the link to the portal somewhere somehow:
 
@@ -55,11 +55,11 @@ $portal = '(link: ' . $portal_url . ' text: Stripe Portal URL target: _blank)';
 echo kirbytext($portal);
 ````
 
-### Change subscription
+# Change subscription
 
 > Yeah, well ... Let´s get back to the [previous section about managing subscriptions](#manage-stripe-subscription).
 
-### Cancel subscription
+# Cancel subscription
 
 > Same! [Stripe Customer Portal](https://stripe.com/blog/billing-customer-portal) rules all of it!
 
@@ -71,7 +71,7 @@ $cancel = '(link: ' . $cancel_url . ' text: Stripe Cancel URL)';
 echo kirbytext($cancel);
 ````
 
-### Show/Hide functions or content based on subscribed tier
+# Show/Hide functions or content based on subscribed tier
 
 Use the following condition somewhere in your templates or snippets:
 
@@ -113,7 +113,7 @@ For illustration we assume an user with the tier **Premium - Monthly** (Look at 
 <?php endif ?>
 ````
 
-### Overall snippet
+# Copy & Paste Snippet for Testing
 
 Place this snippet somewhere in your template, e.g. intro.php.
 
