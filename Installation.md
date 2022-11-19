@@ -1,4 +1,4 @@
-> The assets/code you can download on GitHub website does not include stripe´s PHP library on default (since it is a git submodule)! It is recommended to install this the Plug-In as a git submodule as well. That´s the reason why this repository is a template now since payment process may vary from project to project.
+> The assets/code you can download on GitHub website does not include stripe´s PHP library on default (since it is a git submodule)! It is recommended to install this the Plug-In as a git submodule as well. That was the reason why this repository became a template.
 
 ### Git Submodule (Recommended)
 You can add the Kirby Memberkit Plug-In as a git submodule as well:
@@ -17,5 +17,3 @@ $ git submodule foreach git pull
 $ git commit -am "Update submodules"
 $ git submodule update --init --recursive
 ````
-### Git Template
-Use this repository as template and create your own version of it.
